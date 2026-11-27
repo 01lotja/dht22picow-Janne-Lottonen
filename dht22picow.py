@@ -56,9 +56,6 @@ print("HTTP palvelun toimii")
 while True:
     conn, addr = server.accept()
     request = conn.recv(1024).decode()
-   # data = conn.recv(1024)
-    #print(data)
-    #request = data.decode()
     print("Yhteys muodostettu osoitteesta:", addr)
 
 
